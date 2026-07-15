@@ -1,4 +1,4 @@
-# JavaFX Platform Game
+# 2D MARIO GAME
 
 A simple 2D platform game developed in **Java** using **JavaFX**.
 
